@@ -58,6 +58,7 @@ window-rule {
     match app-id=r#"(?i)^(firefox|Tor Browser|librewolf|chromium)$"#
     match app-id=r#"^gimp$"#
     match app-id=r#".*VSCode$"#
+    match app-id=r#".*roomeqwizard.*"# title=r#"^REW V.*"#
     default-column-width { proportion 1.0; }
 }
 
@@ -80,7 +81,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id=r#"(?i)^carla$"#
+    match app-id=r#"(?i)^carla$"# title=r#"^Carla - .*\.carxp$"#
     open-maximized false
     open-focused false
     open-on-workspace "Carla"
@@ -102,5 +103,11 @@ window-rule {
 window-rule {
     match title=r#".* \(GUI\)$"#
     exclude app-id="."
+    open-floating true
+}
+
+window-rule {
+    match app-id=r#".*roomeqwizard.*"#
+    exclude title=r#"^REW V.*"#
     open-floating true
 }
