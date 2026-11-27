@@ -35,7 +35,7 @@ Singleton {
     readonly property string status: batteryStatus
     readonly property bool isPlugged: batteryStatus === "fully-charged" || batteryStatus === "charging" || batteryStatus === "pending-charge" || batteryStatus === "pending-discharge"
     readonly property bool isLow: capacityBattery < 25
-    readonly property bool isCritical: capacityBattery < 15
+    readonly property bool isCritical: capacityBattery < 15 && !isPlugged
 
     property int capacityBattery: 0
     property string batteryStatus: "Unknown"

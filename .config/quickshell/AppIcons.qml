@@ -15,6 +15,7 @@ Singleton {
         "class<kitty> title<rmpc>": "\u{f0387}",
         "class<carla>": "\u{f067d}",
         "title<.*youtube.*>": "\uf16a",
+        "class<librewolf> title<.* — VPN — LibreWolf>": "",
         "class<librewolf>": "\uf269",
         "class<firefox>": "\u{f0239}",
         "class<chromium>": "\uf268",

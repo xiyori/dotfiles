@@ -1,26 +1,20 @@
 output "eDP-1" {
     scale 1.8
-    position x=0 y=0
 }
 
-output "HDMI-A-1" {
+output "Microstep MAG 322URDF Unknown" {
     mode "3840x2160@143.851"
     scale 2
     position x=0 y=0
 }
 
-output "HDMI-A-5" {
-    mode "3840x2160@143.851"
-    scale 2
+output "PNP(AOC) Q32V4WG5 QHPNBHA000840" {
+    mode "2560x1440@74.968"
+    scale 1.33333
     position x=0 y=0
 }
 
-output "DP-1" {
+output "LG Electronics LG HDR 4K 107NTNH29471" {
     scale 2
-    position x=-1920 y=-216
-}
-
-output "DP-3" {
-    scale 1
-    position x=-1920 y=-216
+    position x=0 y=0
 }

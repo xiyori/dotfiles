@@ -17,4 +17,12 @@ input {
     mouse {
         accel-profile "flat"
     }
+
+    tablet {
+        map-to-output "eDP-1"
+    }
+
+    touch {
+        map-to-output "eDP-1"
+    }
 }
