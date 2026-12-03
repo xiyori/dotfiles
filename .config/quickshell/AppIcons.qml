@@ -34,7 +34,9 @@ Singleton {
         "class<libreoffice-writer>": "\u{f0219}",
         "class<libreoffice-calc>": "\uf0ce",
         "class<Throne>": "\u{f0582}",
-        "class<.*obsproject.*>": ""
+        "class<.*obsproject.*>": "",
+        "class<org.gnome.FileRoller>": "",
+        "class<texstudio>": ""
     })
 
     readonly property var rules: {

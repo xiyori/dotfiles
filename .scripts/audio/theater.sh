@@ -51,6 +51,8 @@ else
         pw-link "${theater_node}:${out_ports[i]}" "${sink_node}:${in_ports[i]}"
     done
 
+    # echo 83 > /tmp/loudness TODO
     echo "Home Theater" > /tmp/active_profile
+    ~/.scripts/bar_refresh sound
     ~/.scripts/bar_refresh soundprofile
 fi

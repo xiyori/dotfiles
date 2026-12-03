@@ -106,8 +106,10 @@ binds {
     Mod+WheelScrollDown cooldown-ms=15 { spawn-sh "~/.scripts/workspace_swipe.py next"; }
     Mod+Shift+WheelScrollUp cooldown-ms=15 { move-column-left; }
     Mod+Shift+WheelScrollDown cooldown-ms=15 { move-column-right; }
-    Mod+Alt+WheelScrollUp cooldown-ms=15 { consume-or-expel-window-left; }
-    Mod+Alt+WheelScrollDown cooldown-ms=15 { consume-or-expel-window-right; }
+    Mod+Alt+WheelScrollUp cooldown-ms=15 { move-column-to-workspace-up; }
+    Mod+Alt+WheelScrollDown cooldown-ms=15 { move-column-to-workspace-down; }
+    Mod+Ctrl+WheelScrollUp cooldown-ms=15 { move-workspace-up; }
+    Mod+Ctrl+WheelScrollDown cooldown-ms=15 { move-workspace-down; }
 }
 
 recent-windows {

@@ -58,6 +58,7 @@ window-rule {
     match app-id=r#"(?i)^(firefox|Tor Browser|librewolf|chromium)$"#
     match app-id=r#"^gimp$"#
     match app-id=r#".*VSCode$"#
+    match app-id=r#"^texstudio$"#
     match app-id=r#".*roomeqwizard.*"# title=r#"^REW V.*"#
     default-column-width { proportion 1.0; }
 }
